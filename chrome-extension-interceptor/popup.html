@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 600px; font-family: sans-serif; padding: 10px; }
+    h2 { margin-top: 0; }
+    #log-container {
+      max-height: 400px;
+      overflow-y: auto;
+      border: 1px solid #ccc;
+      padding: 5px;
+    }
+    .log-item {
+      border-bottom: 1px solid #eee;
+      padding: 5px 0;
+      font-size: 12px;
+      word-break: break-all;
+    }
+    .log-item:last-child { border-bottom: none; }
+    .log-meta { font-weight: bold; color: #333; }
+    .log-type { display: inline-block; padding: 2px 5px; border-radius: 3px; color: white; margin-right: 5px; }
+    .type-xhr { background-color: #2196F3; }
+    .type-fetch { background-color: #4CAF50; }
+    .type-ws { background-color: #FF9800; }
+    .log-body { margin-top: 5px; color: #555; max-height: 100px; overflow-y: auto; background: #f9f9f9; padding: 5px; }
+    #controls { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <div id="controls">
+    <button id="clear-btn">清空日志</button>
+    <button id="refresh-btn">刷新</button>
+  </div>
+  <div id="log-container">
+    <div style="text-align: center; color: #999; padding: 20px;">暂无日志</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

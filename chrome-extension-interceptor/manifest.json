@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "HTTP & WS Interceptor",
+  "version": "0.1.0",
+  "permissions": ["webRequest", "scripting", "storage"],
+  "host_permissions": ["*://*/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Interceptor Logs"
+  },
+  "background": { "service_worker": "background.js", "type": "module" }
+}
